@@ -17,3 +17,4 @@ if failed:
     print("Performance regression detected.")
     sys.exit(1)
 print("Performance OK")
+ 
