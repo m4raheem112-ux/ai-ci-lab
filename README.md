@@ -51,3 +51,5 @@ docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 Open http://localhost:8080 and create a Multibranch Pipeline connected to the GitHub repository.
 
 Synthetic data is for this teaching exercise. Report actual local, GitHub and Jenkins results; do not claim unverified checks passed.
+
+Testing AI-enabled CI pipeline through pull request.
