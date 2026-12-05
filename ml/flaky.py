@@ -11,4 +11,3 @@ with open("quarantine.txt", "w", encoding="utf-8") as handle:
         if rate >= 0.20:
             handle.write(name + "\n")
 print("Created quarantine.txt")
-
